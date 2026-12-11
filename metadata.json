@@ -1,0 +1,6 @@
+{
+  "name": "SPIELHALLE — Arcade & Volleyball Legends",
+  "description": "Deine persönliche Spiele-Website mit Volleyball Legends, Street Hoops Pro, Apex Racer und Brick Blitz — komplett statisch und bereit für GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
